@@ -1,0 +1,57 @@
+SupplyMind-AI/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── external/
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_demand_forecasting.ipynb
+│   └── 03_inventory_analysis.ipynb
+│
+├── src/
+│   └── supplymind/
+│       │
+│       ├── data/
+│       │   ├── generate_data.py
+│       │   ├── load_data.py
+│       │   └── preprocessing.py
+│       │
+│       ├── models/
+│       │   ├── forecasting.py
+│       │   ├── inventory.py
+│       │   └── supplier_risk.py
+│       │
+│       ├── agents/
+│       │   ├── supervisor.py
+│       │   ├── demand_agent.py
+│       │   ├── inventory_agent.py
+│       │   ├── supplier_agent.py
+│       │   ├── risk_agent.py
+│       │   └── procurement_agent.py
+│       │
+│       ├── tools/
+│       │   ├── inventory_tools.py
+│       │   ├── supplier_tools.py
+│       │   └── procurement_tools.py
+│       │
+│       ├── graph/
+│       │   ├── state.py
+│       │   └── workflow.py
+│       │
+│       ├── database/
+│       │   ├── connection.py
+│       │   └── models.py
+│       │
+│       └── api/
+│           └── main.py
+│
+├── tests/
+│
+├── frontend/
+│
+├── .env
+├── .gitignore
+├── pyproject.toml
+└── README.md
